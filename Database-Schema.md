@@ -2,8 +2,38 @@
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
+|team_id|integer|foreign key (references teams), indexed|
+|image_url|string|---|
 |username|string|not null, indexed, unique|
 |password_digest|string|not null|
 |session_token|string|not null, indexed, unique|
 
-### 
+### Projects
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|creator_id|integer|not null, foreign key (references users), indexed|
+|project_name|string|not null, indexed|
+|description|text|---|
+|privacy|boolean|default (false)|
+
+### Tasks
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|project_id|integer|not null, foreign key (references projects), indexed|
+|task_name|string|not null, indexed|
+|body|text|---|
+
+### Teams
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|project_id|integer|not null, foreign key (references projects), indexed|
+
+### Team Membership
+|column name|data type|details|
+|---|---|---|
+|id|integer|not null, primary key|
+|team_id|integer|not null, foreign key (references teams), indexed|
+|member_id|integer|not null, foreign key (references users), indexed|
