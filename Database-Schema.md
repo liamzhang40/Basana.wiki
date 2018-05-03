@@ -2,6 +2,7 @@
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
+|task_id|integer|not null, foreign key (references tasks), indexed|
 |image_url|string|---|
 |username|string|not null, indexed, unique|
 |password_digest|string|not null|
