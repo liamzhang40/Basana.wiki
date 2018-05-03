@@ -1,4 +1,3 @@
-{
   entities: {
     tasks: {
       1: {
@@ -79,4 +78,3 @@
     chirpForm: ["Project name cannot be blank"],
   },
   session: { id: 57 }
-}
