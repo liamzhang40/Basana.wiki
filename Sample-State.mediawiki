@@ -1,4 +1,52 @@
   entities: {
+    users: {
+      12: {
+        id: 12,
+        username: "Liam",
+        imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg",
+        teamIds: [12,34,56,34]
+      },
+      23: {
+        id: 23,
+        username: "Josh",
+        imgUrl: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg",
+        teamIds: [3,75,2,7]
+      },
+      44: {
+        id: 44,
+        username: "Ben",
+        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      },
+      57: {
+        id: 57,
+        username: "Chris",
+        imgUrl: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg",
+        teamIds: [21]
+      }
+    },
+    projects: {
+      1: {
+        id: 1,
+        creatorId: 23,
+        name: "Asana clone",
+        description: "A functional clone website of Asana",
+        privacy: false
+      },
+      2: {
+        id: 2,
+        creatorId: 44,
+        name: "Soundcloud clone",
+        description: "A functional clone website of Soundcloud",
+        privacy: true
+      },
+      3: {
+        id: 3,
+        creatorId: 12,
+        name: "Clinic office",
+        description: "A website of internal medicine office",
+        privacy: true
+      }
+    },
     tasks: {
       1: {
         id: 1,
@@ -17,6 +65,7 @@
         dueDate: 2018/02/30
       },
       3: {
+        id: 3,
         projectId: 3,
         assigneeId: 28,
         name: "make test case",
@@ -24,49 +73,18 @@
         dueDate: 2018/05/07
       }
     },
-    projects: {
+    teams: {
       1: {
         id: 1,
-        createId: 23,
-        name: "Asana clone",
-        description: "A functional clone website of Asana",
-        privacy: false
-      },
+        memberIds: [3,4,65,87]
+      }
       2: {
         id: 2,
-        createId: 44,
-        name: "Soundcloud clone",
-        description: "A functional clone website of Soundcloud",
-        privacy: true
-      },
+        memberIds: [3,7,4,56]
+      }
       3: {
         id: 3,
-        createId: 12,
-        name: "Clinic office",
-        description: "A website of internal medicine office",
-        privacy: true
-      }
-    },
-    users: {
-      12: {
-        id: 12,
-        username: "Liam",
-        imgUrl: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
-      }
-      23: {
-        id: 23,
-        username: "Josh",
-        imgUrl: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
-      },
-      44: {
-        id: 44,
-        username: "Ben",
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
-      },
-      57: {
-        id: 57,
-        username: "Chris",
-        imgUrl: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
+        memberIds: [5,8,4,2,64]
       }
     }
   },
