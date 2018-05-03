@@ -2,7 +2,6 @@
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|task_id|integer|not null, foreign key (references tasks), indexed|
 |image_url|string|---|
 |username|string|not null, indexed, unique|
 |password_digest|string|not null|
@@ -22,6 +21,7 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |project_id|integer|not null, foreign key (references projects), indexed|
+|assignee_id|integer|not null, foreign key (references users), indexed|
 |task_name|string|not null, indexed|
 |body|text|---|
 |due_date|datetime|---|
