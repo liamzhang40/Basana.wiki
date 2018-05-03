@@ -30,6 +30,7 @@
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
+|project_id|integer|not null, foreign key (references projects), indexed|
 |membership_id|integer|not null, foreign key (references team memberships), indexed|
 
 ### Team Memberships
