@@ -75,6 +75,6 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Project name cannot be blank"],
+    projectForm: ["Project name cannot be blank"],
   },
   session: { id: 57 }
