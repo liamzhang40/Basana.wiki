@@ -1,4 +1,6 @@
-  entities: {
+```
+{ 
+ entities: {
     users: {
       12: {
         id: 12,
@@ -96,3 +98,5 @@
     projectForm: ["Project name cannot be blank"],
   },
   session: { id: 57 }
+}
+```
