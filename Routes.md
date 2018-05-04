@@ -1,4 +1,4 @@
-## Frontend Routes
+# **Frontend Routes**
 * `/` - frontpage
 * `/login`
 * `/signup`
@@ -10,4 +10,15 @@
 
 ***
 
-## Backend Routes
+# **Backend Routes**
+### HTML 
+* `GET /` `StaticPagesController#root`
+### API Endpoints
+### `users`
+* `POST /api/users` - sign up
+* `GET /api/user/:id` - returns the users info of displayed team (use index or show)
+### `session`
+* `POST /api/session` - log in
+* `DELETE /api/session` - log out
+### `projects`
+* `GET /api/projects/:id` - returns projects of given id (use index or show)
