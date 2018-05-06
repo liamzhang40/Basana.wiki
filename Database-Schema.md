@@ -12,6 +12,7 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |creator_id|integer|not null, foreign key (references users), indexed|
+|team_id|integer|not null, foreign key (references projects), indexed|
 |name|string|not null, indexed|
 |description|text|---|
 |privacy|boolean|default (false)|
@@ -30,7 +31,6 @@
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
-|project_id|integer|not null, foreign key (references projects), indexed|
 
 ### Team Memberships
 |column name|data type|details|
