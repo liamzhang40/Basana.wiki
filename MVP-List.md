@@ -6,10 +6,19 @@
 ### 3. Hosting on Heroku
 ### 4. Teams
 * Logged in user can create teams
-* team members can invite more team members
+* Team members can edit team
+* Team members can invite more team members
+* A team can create many projects
 ### 5. Projects
-* Logged in user can create projects
+* Team members can create projects
+* Project can be private to the creator
+* A project can have many tasks
 ### 6. Tasks
+* Team members can create tasks
+* Each task can be assigned to a single team member
+* Tasks have due dates
 ### 7. Profile for each user
+* Logged in user can upload his or her own avatar 
+* Logged in user can access and edit its own profile
 ### 8. Calendar
 ### 9. Comments on tasks
