@@ -20,9 +20,21 @@
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
+### `teams`
+* `GET /api/teams`
+* `GET /api/teams/:id` - returns team of given id
+* `POST /api/teams` - creates a new team
+* `PATCH /api/teams/:id` - edit a team
+* `DELETE /api/teams/:id` - delete a team
 ### `projects`
 * `GET /api/projects`
-* `GET /api/projects/:id` - returns projects of given id
-* `POST /api/projects` - creates a new project
-* `PATCH /api/projects/:id` - edit a project
-* `DELETE /api/projects/:id` - delete a project
+* `GET /api/projects/:id`
+* `POST /api/projects`
+* `PATCH /api/projects/:id`
+* `DELETE /api/projects/:id`
+### `tasks`
+* `GET /api/tasks`
+* `GET /api/tasks/:id`
+* `POST /api/tasks`
+* `PATCH /api/tasks/:id`
+* `DELETE /api/tasks/:id`
