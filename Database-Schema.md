@@ -12,7 +12,7 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |creator_id|integer|not null, foreign key (references users), indexed|
-|team_id|integer|not null, foreign key (references projects), indexed|
+|team_id|integer|not null, foreign key (references teams), indexed|
 |name|string|not null, indexed|
 |description|text|---|
 |privacy|boolean|default (false)|
