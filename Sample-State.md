@@ -26,6 +26,23 @@
         teamIds: [21]
       }
     },
+    teams: {
+      1: {
+        id: 1,
+        memberIds: [3,4,65,87],
+        projectIds: [2,4,3,42]
+      }
+      2: {
+        id: 2,
+        memberIds: [3,7,4,56]
+        projectIds: [87,43,63,2]
+      }
+      3: {
+        id: 3,
+        memberIds: [5,8,4,2,64]
+        projectIds: [5,2,6]
+      }
+    },
     projects: {
       1: {
         id: 1,
@@ -76,23 +93,6 @@
         name: "make test case",
         body: "write rpsecs for unit tests",
         dueDate: 2018/05/07
-      }
-    },
-    teams: {
-      1: {
-        id: 1,
-        memberIds: [3,4,65,87],
-        projectIds: [2,4,3,42]
-      }
-      2: {
-        id: 2,
-        memberIds: [3,7,4,56]
-        projectIds: [87,43,63,2]
-      }
-      3: {
-        id: 3,
-        memberIds: [5,8,4,2,64]
-        projectIds: [5,2,6]
       }
     }
   },
