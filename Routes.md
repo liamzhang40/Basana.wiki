@@ -16,14 +16,13 @@
 ### API Endpoints
 ### `users`
 * `POST /api/users` - sign up
-* `GET /api/user/:id` - returns the users info of displayed team (use index or show)
-// fire multiple ajax requests or add conditional in index page or controller to return members
+* `GET /api/user/:id` - returns the users info of displayed team
 ### `session`
 * `POST /api/session` - log in
 * `DELETE /api/session` - log out
 ### `projects`
 * `GET /api/projects`
-* `GET /api/projects/:id` - returns projects of given id (use index or show)
+* `GET /api/projects/:id` - returns projects of given id
 * `POST /api/projects` - creates a new project
 * `PATCH /api/projects/:id` - edit a project
 * `DELETE /api/projects/:id` - delete a project
