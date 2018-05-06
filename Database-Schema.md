@@ -31,6 +31,7 @@
 |column name|data type|details|
 |---|---|---|
 |id|integer|not null, primary key|
+|name|string|not null, indexed|
 
 ### Team Memberships
 |column name|data type|details|
