@@ -5,7 +5,7 @@ Welcome to the Basana wiki!
 [Basana Heroku]()(does not work yet)
 
 + [Component Hierarchy](https://github.com/liamzhang40/Basana/wiki/Component-Hierarchy-with-Wireframes)
-+ [Database Schema] (database-schema)
-+ [MVP list] (mvp-list)
-+ [Routes] (routes)
-+ [Sample State] (sample-state)
++ [Database Schema](https://github.com/liamzhang40/Basana/wiki/Database-Schema)
++ [MVP list](https://github.com/liamzhang40/Basana/wiki/MVP-List)
++ [Routes](https://github.com/liamzhang40/Basana/wiki/Routes)
++ [Sample State](https://github.com/liamzhang40/Basana/wiki/Sample-State)
