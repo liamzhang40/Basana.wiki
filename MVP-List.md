@@ -1,5 +1,7 @@
 ### 1. New account creation, login, and guest/demo login
-       *
+       * Users can sign up, sign in, log out
+       * Users can use a demo login to try the site
+       * Users can't use certain features without logging in (creating chirps & likes)
 ### 2. A production README 
 ### 3. Hosting on Heroku
 ### 4. Projects
