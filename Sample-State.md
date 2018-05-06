@@ -32,21 +32,24 @@
         creatorId: 23,
         name: "Asana clone",
         description: "A functional clone website of Asana",
-        privacy: false
+        privacy: false,
+        taskIds: [23,12,6,4]
       },
       2: {
         id: 2,
         creatorId: 44,
         name: "Soundcloud clone",
         description: "A functional clone website of Soundcloud",
-        privacy: true
+        privacy: true,
+        taskIds: [764,6,3]
       },
       3: {
         id: 3,
         creatorId: 12,
         name: "Clinic office",
         description: "A website of internal medicine office",
-        privacy: true
+        privacy: true,
+        taskIds: [7,4,3,2]
       }
     },
     tasks: {
@@ -78,15 +81,18 @@
     teams: {
       1: {
         id: 1,
-        memberIds: [3,4,65,87]
+        memberIds: [3,4,65,87],
+        projectIds: [2,4,3,42]
       }
       2: {
         id: 2,
         memberIds: [3,7,4,56]
+        projectIds: [87,43,63,2]
       }
       3: {
         id: 3,
         memberIds: [5,8,4,2,64]
+        projectIds: [5,2,6]
       }
     }
   },
