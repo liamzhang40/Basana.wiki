@@ -100,6 +100,7 @@
     loading: true/false
   },
   errors: {
+    signup: ["Password length shorter than 6"]
     login: ["Incorrect username/password combination"],
     projectForm: ["Project name cannot be blank"],
   },
