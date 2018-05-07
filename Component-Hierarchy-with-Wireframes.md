@@ -38,7 +38,10 @@
 * Route: `/#/dashboard`
 * State: `projects`, `teams`, `session`
 * Components: 
-  * `createProjectFormContainer` + `projectForm`
+  * `createProjectFormContainer` + `projectForm` (Modal)
+  * `editProjectFormContainer` + `projectForm` (Modal)
+  * `createTeamFormContainer` + `teamForm` (Modal)
+  * `editTeamFormContainer` + `teamForm` (Modal)
   * `addTeamMemberFormContainer` + `teamMemberForm`
   * `taskSearchIndexContainer` + `taskSearchIndex`
     * Route: `/#/dashboard`
@@ -50,7 +53,8 @@
 * Route: `/#`
 * State: `tasks`
 * Components:
-  * `createTaskForm` + `taskForm`
+  * `createTaskFormContainer` + `taskForm`
+  * `editTaskFormContainer` + `taskForm`
   * `taskIndex`
     * `taskIndexItem`
 
