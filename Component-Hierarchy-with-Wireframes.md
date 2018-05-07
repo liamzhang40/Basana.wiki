@@ -9,15 +9,21 @@
 
 ## SplashNavBar
 * Route: `/#`
-* State: `session`
-
+* State: NA
+* Components: 
+  * `userFormContainer` + `userForm`
+  * `sessionFormContainer` + `SessionForm`
+ 
 ## SideNavBar
 * Route: `/#/dashboard`
 * State: `projects`, `teams`, `users`
 * Components: 
-  * `projectIndex` - `projectIndexItem`
+  * `createProjectFromContainer` + `project`
+  * `projectIndex`
+     * `projectIndexItem`
   * `inviteTeamMemberFormContainer` + `inviteTeamMemberForm`
-  * `teamMemberIndex` - `teamMemberIndexItem`
+  * `teamMemberIndex`
+     * `teamMemberIndexItem`
 
 ## TopNavBar
 * Route: '/#/dashboard' 
