@@ -14,11 +14,11 @@
 * Route: `/#`
 * State: NA
 * Components: 
-  * `userFormContainer` + `userForm` (Modal)
+  * `SignupFormContainer` + `SessionForm` (Modal)
     * Route: NA
     * State: `errors.signup`, `ui`
     * Link to `/#/login`
-  * `sessionFormContainer` + `sessionForm` (Modal)
+  * `LoginFormContainer` + `SessionForm` (Modal)
     * Route: NA
     * State: `errors.login`, `ui`
     * Link to `/#/signup`
