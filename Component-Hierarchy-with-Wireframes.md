@@ -14,19 +14,23 @@
 * Route: `/#`
 * State: NA
 * Components: 
+[[https://github.com/liamzhang40/Basana/blob/master/basana_wireframe/1-Homepage-2x.png]]
   * `SignupFormContainer` + `SessionForm` (Modal)
     * Route: NA
     * State: `errors.signup`, `ui`
     * Link to `/#/login`
+[[https://github.com/liamzhang40/Basana/blob/master/basana_wireframe/2-Sign-up-2x.png]]
   * `LoginFormContainer` + `SessionForm` (Modal)
     * Route: NA
     * State: `errors.login`, `ui`
     * Link to `/#/signup`
+[[https://github.com/liamzhang40/Basana/blob/master/basana_wireframe/3-Log-In-2x.png]]
 
 ## SideNavBar
 * Route: `/#/dashboard`
 * State: `projects`, `teams`, `users`
 * Components: 
+[[https://github.com/liamzhang40/Basana/blob/master/basana_wireframe/4-Side-nav-bar-2x.png]]
   * `createProjectFromContainer` + `projectForm`
   * `projectIndex`
      * `projectIndexItem`
@@ -38,6 +42,7 @@
 * Route: `/#/dashboard`
 * State: `projects`, `teams`, `session`
 * Components: 
+[[https://github.com/liamzhang40/Basana/blob/master/basana_wireframe/5-Top-nav-bar-2x.png]]
   * `createProjectFormContainer` + `projectForm` (Modal)
   * `editProjectFormContainer` + `projectForm` (Modal)
   * `createTeamFormContainer` + `teamForm` (Modal)
@@ -62,4 +67,5 @@
 * Route: `/#`
 * State: NA
 * Components:
+[[https://github.com/liamzhang40/Basana/blob/master/basana_wireframe/1-Homepage-2x.png]]
   * placeholder text
