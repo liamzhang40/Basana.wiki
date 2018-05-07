@@ -35,7 +35,7 @@
 |---|---|---|
 |id|integer|not null, primary key|
 |project_id|integer|not null, foreign key (references projects), indexed|
-|assignee_id|integer|not null, foreign key (references users), indexed|
+|assignee_id|integer|optional, task starts with no assignee|
 |name|string|not null, indexed|
 |body|text|---|
 |due_date|datetime|---|
