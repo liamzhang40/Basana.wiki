@@ -1,11 +1,14 @@
-## Functional Component Hierarchy
+# Functional Component Hierarchy
 * `Root`
   * App
-    * SideNavBar
     * SplashNavBar
+    * SideNavBar
     * TopNavBar
     * MainPage
     * Footer
+
+***
+
 
 ## SplashNavBar
 * Route: `/#`
@@ -15,7 +18,7 @@
     * Route: NA
     * State: `errors.signup`, `ui`
     * Link to `/#/login`
-  * `sessionFormContainer` + `SessionForm` (Modal)
+  * `sessionFormContainer` + `sessionForm` (Modal)
     * Route: NA
     * State: `errors.login`, `ui`
     * Link to `/#/signup`
@@ -35,12 +38,24 @@
 * Route: `/#/dashboard`
 * State: `projects`, `teams`, `session`
 * Components: 
-  * `createProjectFromContainer` + `projectForm`
+  * `createProjectFormContainer` + `projectForm`
   * `addTeamMemberFormContainer` + `teamMemberForm`
+  * `taskSearchIndexContainer` + `taskSearchIndex`
+    * Route: `/#/dashboard`
+    * State: `ui`
+    * Components:
+      * TaskSearchIndexItem
 
-## TasksSearch
-* taskSearchIndexContainer + taskSearchIndex
-  * Route: `/#/dashboard`
-  * State: `ui`
-  * Components:
-    * TaskSearchIndexItem
+## MainPage
+* Route: `/#`
+* State: `tasks`
+* Components:
+  * `createTaskForm` + `taskForm`
+  * `taskIndex`
+    * `taskIndexItem`
+
+## Footer
+* Route: `/#`
+* State: NA
+* Components:
+  * placeholder text
