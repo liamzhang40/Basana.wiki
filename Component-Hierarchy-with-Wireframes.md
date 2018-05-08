@@ -58,6 +58,7 @@
 * Route: `/#`
 * State: `tasks`
 * Components:
+[[https://github.com/liamzhang40/Basana/blob/master/basana_wireframe/6-%20Main-page-2x.png]]
   * `createTaskFormContainer` + `taskForm`
   * `editTaskFormContainer` + `taskForm`
   * `taskIndex`
