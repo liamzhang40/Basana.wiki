@@ -1,9 +1,9 @@
-### 1. New account creation, login, and guest/demo login(05/07/2018 - 05/08/2018)
+### 1. New account creation, login, and guest/demo login (05/07/2018 - 05/08/2018)
 * Users can sign up, sign in, log out
 * Users can use a demo login to experience the site
 * Users have to sign in in order to access any feature
-### 2. A production README 
-### 3. Hosting on Heroku
+### 2. A production README (05/17/2018)
+### 3. Hosting on Heroku (05/08/2018)
 ### 4. Teams (05/09/2018 - 05/10/2018)
 * Logged in user can create teams
 * Team members can edit team
