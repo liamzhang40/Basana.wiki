@@ -1,12 +1,11 @@
 # **Frontend Routes**
-* `#/` - frontpage
-* `#/login`
-* `#/signup`
+* `#/` - frontpage (login, signup form)
 * `#/dashboard` - homepage
-* `#/dashboard/users/:userId` - team members in one team
-* `#/dashboard/projects/:projectId` - projects created by current user
-* `#/dashboard/tasks/:taskId` - tasks that belong to a project
-* `#/dashboard/teams/:teamId` - teams that current user belongs
+* `#/dashboard/teams/:teamId` current team
+* `#/dashboard/teams/:teamId/users/:userId` first team in the team table that has current user
+* `#/dashboard/teams/:teamId/projects/:projectId` projects belong to a certain team
+* `#/dashboard/teams/:teamId/users/:userId/tasks/:taskId` current user's tasks
+* `#/dashboard/teams/:teamId/projects/:projectId/tasks/:taskId` current project's tasks
 
 ***
 
