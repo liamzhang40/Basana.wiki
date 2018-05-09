@@ -97,7 +97,7 @@
     }
   },
   ui: {
-    loading: true/false
+    modal: 'signup'
   },
   errors: {
     signup: ["Password length shorter than 6"]
