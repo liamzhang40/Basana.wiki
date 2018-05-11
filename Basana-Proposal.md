@@ -2,7 +2,7 @@ Welcome to the Basana wiki!
 
 # Basana Proposal
 
-[Basana Heroku]()(does not work yet)
+[Basana Heroku](https://basana.herokuapp.com/#/)
 
 + [Component Hierarchy](https://github.com/liamzhang40/Basana/wiki/Component-Hierarchy-with-Wireframes)
 + [Database Schema](https://github.com/liamzhang40/Basana/wiki/Database-Schema)
