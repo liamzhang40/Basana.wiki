@@ -2,11 +2,8 @@
 * `#/` - frontpage (login, signup form)
 * `#/dashboard` - homepage
 * `#/dashboard/teams/:teamId` current team
-* `#/dashboard/teams/new` create team form
 * `#/dashboard/teams/:teamId` first team in the team table that has current user
-* `#/dashboard/teams/:teamId/projects/new` create new project
 * `#/dashboard/teams/:teamId/users/:userId/` current user's tasks
-* `#/dashboard/teams/:teamId/users/:userId/tasks/new` create new task under current user
 * `#/dashboard/teams/:teamId/projects/:projectId/` current project's tasks
 * `#/dashboard/teams/:teamId/projects/:projectId/tasks/new` create new task under a project
 
